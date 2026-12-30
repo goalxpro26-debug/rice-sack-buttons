@@ -1,0 +1,544 @@
+{
+ "levels": [
+  {
+   "n": 1,
+   "limit": 4,
+   "mission": "quiet",
+   "param": 1,
+   "param2": 0,
+   "bot_score": 380,
+   "bot_seq": "12120000",
+   "bad_first": 0,
+   "jar": [
+    4,
+    2,
+    3,
+    2
+   ],
+   "decoys": 3,
+   "garments": [
+    {
+     "rule": "alt",
+     "slots": 4,
+     "who": 1,
+     "cloth": 1
+    },
+    {
+     "rule": "same",
+     "slots": 4,
+     "who": 2,
+     "cloth": 3
+    }
+   ],
+   "attempt": 86
+  },
+  {
+   "n": 2,
+   "limit": 4,
+   "mission": "rainbow",
+   "param": 4,
+   "param2": 0,
+   "bot_score": 390,
+   "bot_seq": "023222112",
+   "bad_first": 1,
+   "jar": [
+    1,
+    2,
+    7,
+    1
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "alt",
+     "slots": 4,
+     "who": 2,
+     "cloth": 2
+    },
+    {
+     "rule": "pairs",
+     "slots": 5,
+     "who": 3,
+     "cloth": 0
+    }
+   ],
+   "attempt": 1142
+  },
+  {
+   "n": 3,
+   "limit": 4,
+   "mission": "thrifty",
+   "param": 3,
+   "param2": 0,
+   "bot_score": 430,
+   "bot_seq": "0022012330313",
+   "bad_first": 1,
+   "jar": [
+    4,
+    2,
+    3,
+    7
+   ],
+   "decoys": 3,
+   "garments": [
+    {
+     "rule": "pairs",
+     "slots": 4,
+     "who": 3,
+     "cloth": 3
+    },
+    {
+     "rule": "steps",
+     "slots": 4,
+     "who": 4,
+     "cloth": 1
+    },
+    {
+     "rule": "alt",
+     "slots": 5,
+     "who": 5,
+     "cloth": 3
+    }
+   ],
+   "attempt": 17
+  },
+  {
+   "n": 4,
+   "limit": 4,
+   "mission": "pairs",
+   "param": 2,
+   "param2": 0,
+   "bot_score": 440,
+   "bot_seq": "02102030333223",
+   "bad_first": 1,
+   "jar": [
+    4,
+    1,
+    4,
+    7
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "cycle",
+     "slots": 5,
+     "who": 4,
+     "cloth": 0
+    },
+    {
+     "rule": "alt",
+     "slots": 4,
+     "who": 5,
+     "cloth": 2
+    },
+    {
+     "rule": "pairs",
+     "slots": 5,
+     "who": 0,
+     "cloth": 0
+    }
+   ],
+   "attempt": 9
+  },
+  {
+   "n": 5,
+   "limit": 4,
+   "mission": "bold",
+   "param": 5,
+   "param2": 0,
+   "bot_score": 440,
+   "bot_seq": "12301123210000",
+   "bad_first": 0,
+   "jar": [
+    5,
+    4,
+    4,
+    3
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "steps",
+     "slots": 5,
+     "who": 5,
+     "cloth": 1
+    },
+    {
+     "rule": "mirror",
+     "slots": 5,
+     "who": 0,
+     "cloth": 3
+    },
+    {
+     "rule": "same",
+     "slots": 4,
+     "who": 1,
+     "cloth": 1
+    }
+   ],
+   "attempt": 41
+  },
+  {
+   "n": 6,
+   "limit": 4,
+   "mission": "gentle",
+   "param": 1,
+   "param2": 0,
+   "bot_score": 450,
+   "bot_seq": "120211321332323",
+   "bad_first": 0,
+   "jar": [
+    1,
+    4,
+    5,
+    7
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "mirror",
+     "slots": 5,
+     "who": 0,
+     "cloth": 2
+    },
+    {
+     "rule": "cycle",
+     "slots": 5,
+     "who": 1,
+     "cloth": 0
+    },
+    {
+     "rule": "alt",
+     "slots": 5,
+     "who": 2,
+     "cloth": 2
+    }
+   ],
+   "attempt": 8
+  },
+  {
+   "n": 7,
+   "limit": 4,
+   "mission": "quiet",
+   "param": 1,
+   "param2": 0,
+   "bot_score": 460,
+   "bot_seq": "0131311133112301",
+   "bad_first": 2,
+   "jar": [
+    2,
+    8,
+    1,
+    7
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "alt",
+     "slots": 6,
+     "who": 1,
+     "cloth": 3
+    },
+    {
+     "rule": "pairs",
+     "slots": 5,
+     "who": 2,
+     "cloth": 1
+    },
+    {
+     "rule": "steps",
+     "slots": 5,
+     "who": 3,
+     "cloth": 3
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "n": 8,
+   "limit": 4,
+   "mission": "rainbow",
+   "param": 4,
+   "param2": 0,
+   "bot_score": 470,
+   "bot_seq": "12312312332122330",
+   "bad_first": 0,
+   "jar": [
+    1,
+    4,
+    6,
+    8
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "cycle",
+     "slots": 6,
+     "who": 2,
+     "cloth": 0
+    },
+    {
+     "rule": "mirror",
+     "slots": 6,
+     "who": 3,
+     "cloth": 2
+    },
+    {
+     "rule": "pairs",
+     "slots": 5,
+     "who": 4,
+     "cloth": 0
+    }
+   ],
+   "attempt": 54
+  },
+  {
+   "n": 9,
+   "limit": 4,
+   "mission": "thrifty",
+   "param": 2,
+   "param2": 0,
+   "bot_score": 490,
+   "bot_seq": "0022001232302300000",
+   "bad_first": 1,
+   "jar": [
+    10,
+    1,
+    5,
+    5
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "pairs",
+     "slots": 5,
+     "who": 3,
+     "cloth": 1
+    },
+    {
+     "rule": "alt",
+     "slots": 5,
+     "who": 4,
+     "cloth": 3
+    },
+    {
+     "rule": "cycle",
+     "slots": 4,
+     "who": 5,
+     "cloth": 1
+    },
+    {
+     "rule": "same",
+     "slots": 5,
+     "who": 0,
+     "cloth": 3
+    }
+   ],
+   "attempt": 7
+  },
+  {
+   "n": 10,
+   "limit": 4,
+   "mission": "pairs",
+   "param": 3,
+   "param2": 0,
+   "bot_score": 510,
+   "bot_seq": "012300100102021222112",
+   "bad_first": 3,
+   "jar": [
+    7,
+    6,
+    9,
+    1
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "steps",
+     "slots": 5,
+     "who": 4,
+     "cloth": 2
+    },
+    {
+     "rule": "mirror",
+     "slots": 6,
+     "who": 5,
+     "cloth": 0
+    },
+    {
+     "rule": "alt",
+     "slots": 5,
+     "who": 0,
+     "cloth": 2
+    },
+    {
+     "rule": "pairs",
+     "slots": 5,
+     "who": 1,
+     "cloth": 0
+    }
+   ],
+   "attempt": 125
+  },
+  {
+   "n": 11,
+   "limit": 4,
+   "mission": "bold",
+   "param": 9,
+   "param2": 1,
+   "bot_score": 520,
+   "bot_seq": "1211211201212301231323",
+   "bad_first": 0,
+   "jar": [
+    2,
+    9,
+    7,
+    6
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "mirror",
+     "slots": 6,
+     "who": 5,
+     "cloth": 3
+    },
+    {
+     "rule": "cycle",
+     "slots": 5,
+     "who": 0,
+     "cloth": 1
+    },
+    {
+     "rule": "steps",
+     "slots": 6,
+     "who": 1,
+     "cloth": 3
+    },
+    {
+     "rule": "alt",
+     "slots": 5,
+     "who": 2,
+     "cloth": 1
+    }
+   ],
+   "attempt": 1
+  },
+  {
+   "n": 12,
+   "limit": 4,
+   "mission": "gentle",
+   "param": 1,
+   "param2": 0,
+   "bot_score": 530,
+   "bot_seq": "01301300113330330312301",
+   "bad_first": 2,
+   "jar": [
+    7,
+    6,
+    2,
+    10
+   ],
+   "decoys": 2,
+   "garments": [
+    {
+     "rule": "cycle",
+     "slots": 6,
+     "who": 0,
+     "cloth": 0
+    },
+    {
+     "rule": "pairs",
+     "slots": 6,
+     "who": 1,
+     "cloth": 2
+    },
+    {
+     "rule": "mirror",
+     "slots": 6,
+     "who": 2,
+     "cloth": 0
+    },
+    {
+     "rule": "steps",
+     "slots": 5,
+     "who": 3,
+     "cloth": 2
+    }
+   ],
+   "attempt": 4
+  }
+ ],
+ "endless": [
+  {
+   "wave": 1,
+   "template": 1,
+   "rot": 1,
+   "limit": 4,
+   "bot_score": 380
+  },
+  {
+   "wave": 2,
+   "template": 2,
+   "rot": 2,
+   "limit": 4,
+   "bot_score": 390
+  },
+  {
+   "wave": 3,
+   "template": 3,
+   "rot": 3,
+   "limit": 4,
+   "bot_score": 430
+  },
+  {
+   "wave": 4,
+   "template": 4,
+   "rot": 0,
+   "limit": 4,
+   "bot_score": 440
+  },
+  {
+   "wave": 5,
+   "template": 5,
+   "rot": 1,
+   "limit": 4,
+   "bot_score": 440
+  },
+  {
+   "wave": 6,
+   "template": 6,
+   "rot": 2,
+   "limit": 4,
+   "bot_score": 450
+  },
+  {
+   "wave": 7,
+   "template": 7,
+   "rot": 3,
+   "limit": 4,
+   "bot_score": 460
+  },
+  {
+   "wave": 8,
+   "template": 8,
+   "rot": 0,
+   "limit": 4,
+   "bot_score": 470
+  },
+  {
+   "wave": 9,
+   "template": 9,
+   "rot": 1,
+   "limit": 4,
+   "bot_score": 490
+  },
+  {
+   "wave": 10,
+   "template": 10,
+   "rot": 2,
+   "limit": 4,
+   "bot_score": 510
+  }
+ ]
+}

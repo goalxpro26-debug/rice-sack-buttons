@@ -1,0 +1,54 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/title.png"
+}
+images {
+  image: "/art/person0.png"
+}
+images {
+  image: "/art/person1.png"
+}
+images {
+  image: "/art/person2.png"
+}
+images {
+  image: "/art/person3.png"
+}
+images {
+  image: "/art/button0.png"
+}
+images {
+  image: "/art/button1.png"
+}
+images {
+  image: "/art/button2.png"
+}
+images {
+  image: "/art/button3.png"
+}
+images {
+  image: "/art/sack.png"
+}
+images {
+  image: "/art/grandma.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/check.png"
+}
+images {
+  image: "/art/particle.png"
+}
+images {
+  image: "/art/spool.png"
+}
+images {
+  image: "/art/mirror.png"
+}

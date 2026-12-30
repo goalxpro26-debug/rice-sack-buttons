@@ -1,0 +1,10 @@
+Game: Rice Sack Buttons
+Genre: Dress-up
+Sub Type: Javascript
+Language: English
+Age Group: check all five Age Groups
+Intended Target Audience: Male and Female
+HTTPS Ready: checked
+game_id: PLACEHOLDER (replace with the HEX Game ID from the portal Upload tab, rebuild, re-verify, re-zip)
+Change Log v1.0.0: First release. 12 fittings plus endless waves, sew missing buttons from the shared rice sack jar onto family outfits, each with its own pattern rule, quietly so grandmother stays asleep, 6 rotating missions, stars and saved progress.
+Activation: upload the zip, save the listing, check HTTPS Ready, preview in the portal iframe, watch a complete ad, re-read Age Group and Intended Target Audience on the saved edit page, then Request Activation. Weekly limit is 2 submissions.

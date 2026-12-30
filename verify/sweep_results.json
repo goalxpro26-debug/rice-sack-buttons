@@ -1,0 +1,153 @@
+{
+  "passed": 12,
+  "total": 12,
+  "rows": [
+    {
+      "level": 1,
+      "ok": true,
+      "score": 380,
+      "expected": 380,
+      "placed": 8,
+      "slots": 8,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=1|placed=8|slots=8|gi=2|garments=2|clinks=0|limit=4|jar=0,0,1,2|sel=0|mission=quiet|param=1|missionok=1|score=380|stars=3|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 2,
+      "ok": true,
+      "score": 390,
+      "expected": 390,
+      "placed": 9,
+      "slots": 9,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=2|placed=9|slots=9|gi=2|garments=2|clinks=0|limit=4|jar=0,0,2,0|sel=2|mission=rainbow|param=4|missionok=1|score=390|stars=3|unlocked=3|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 3,
+      "ok": true,
+      "score": 430,
+      "expected": 430,
+      "placed": 13,
+      "slots": 13,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=3|placed=13|slots=13|gi=3|garments=3|clinks=0|limit=4|jar=0,0,0,3|sel=3|mission=thrifty|param=3|missionok=1|score=430|stars=3|unlocked=4|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 4,
+      "ok": true,
+      "score": 440,
+      "expected": 440,
+      "placed": 14,
+      "slots": 14,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=4|placed=14|slots=14|gi=3|garments=3|clinks=0|limit=4|jar=0,0,0,2|sel=3|mission=pairs|param=2|missionok=1|score=440|stars=3|unlocked=5|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 5,
+      "ok": true,
+      "score": 440,
+      "expected": 440,
+      "placed": 14,
+      "slots": 14,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=5|placed=14|slots=14|gi=3|garments=3|clinks=0|limit=4|jar=0,0,1,1|sel=0|mission=bold|param=5|missionok=1|score=440|stars=3|unlocked=6|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 6,
+      "ok": true,
+      "score": 450,
+      "expected": 450,
+      "placed": 15,
+      "slots": 15,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=6|placed=15|slots=15|gi=3|garments=3|clinks=0|limit=4|jar=0,0,0,2|sel=3|mission=gentle|param=1|missionok=1|score=450|stars=3|unlocked=7|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 7,
+      "ok": true,
+      "score": 460,
+      "expected": 460,
+      "placed": 16,
+      "slots": 16,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=7|placed=16|slots=16|gi=3|garments=3|clinks=0|limit=4|jar=0,0,0,2|sel=1|mission=quiet|param=1|missionok=1|score=460|stars=3|unlocked=8|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 8,
+      "ok": true,
+      "score": 470,
+      "expected": 470,
+      "placed": 17,
+      "slots": 17,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=8|placed=17|slots=17|gi=3|garments=3|clinks=0|limit=4|jar=0,0,0,2|sel=0|mission=rainbow|param=4|missionok=1|score=470|stars=3|unlocked=9|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 9,
+      "ok": true,
+      "score": 490,
+      "expected": 490,
+      "placed": 19,
+      "slots": 19,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=9|placed=19|slots=19|gi=4|garments=4|clinks=0|limit=4|jar=0,0,0,2|sel=0|mission=thrifty|param=2|missionok=1|score=490|stars=3|unlocked=10|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 10,
+      "ok": true,
+      "score": 510,
+      "expected": 510,
+      "placed": 21,
+      "slots": 21,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=10|placed=21|slots=21|gi=4|garments=4|clinks=0|limit=4|jar=0,0,2,0|sel=2|mission=pairs|param=3|missionok=1|score=510|stars=3|unlocked=11|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 11,
+      "ok": true,
+      "score": 520,
+      "expected": 520,
+      "placed": 22,
+      "slots": 22,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=11|placed=22|slots=22|gi=4|garments=4|clinks=0|limit=4|jar=0,0,0,2|sel=3|mission=bold|param=9|missionok=1|score=520|stars=3|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "level": 12,
+      "ok": true,
+      "score": 530,
+      "expected": 530,
+      "placed": 23,
+      "slots": 23,
+      "clinks": 0,
+      "stars": 3,
+      "missionok": "1",
+      "title": "RSB|screen=win|level=12|placed=23|slots=23|gi=4|garments=4|clinks=0|limit=4|jar=0,0,1,1|sel=1|mission=gentle|param=1|missionok=1|score=530|stars=3|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    }
+  ],
+  "errors": [
+    "CONSOLE: Mixed Content: The page at 'https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=156946' was loaded over HTTPS, but requested an insecure frame 'http://image2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTQzMTgmdGw9ODY0MDA=&piggybackCookie=OPU5ed47f85cac7496d90f96ba32b4e459c&gpdr="
+  ]
+}
