@@ -1,0 +1,14 @@
+serving /tmp/rsb/dist/html5/Rice Sack Buttons on http://localhost:8976
+PASS  L1 score=380/380 placed=8/8 clinks=0 stars=3 mission=1
+PASS  L2 score=390/390 placed=9/9 clinks=0 stars=3 mission=1
+PASS  L3 score=430/430 placed=13/13 clinks=0 stars=3 mission=1
+PASS  L4 score=440/440 placed=14/14 clinks=0 stars=3 mission=1
+PASS  L5 score=440/440 placed=14/14 clinks=0 stars=3 mission=1
+PASS  L6 score=450/450 placed=15/15 clinks=0 stars=3 mission=1
+PASS  L7 score=460/460 placed=16/16 clinks=0 stars=3 mission=1
+PASS  L8 score=470/470 placed=17/17 clinks=0 stars=3 mission=1
+PASS  L9 score=490/490 placed=19/19 clinks=0 stars=3 mission=1
+PASS  L10 score=510/510 placed=21/21 clinks=0 stars=3 mission=1
+PASS  L11 score=520/520 placed=22/22 clinks=0 stars=3 mission=1
+PASS  L12 score=530/530 placed=23/23 clinks=0 stars=3 mission=1
+SWEEP 12/12 PASS errors=0

@@ -230,6 +230,7 @@ report_state = function(self)
     .. "|fails=" .. (self.fails or 0)
     .. "|paused=" .. (self.paused and 1 or 0)
     .. "|muted=" .. (self.muted and 1 or 0)
+    .. "|pmuted=" .. (self.player_muted and 1 or 0)
     .. "|auto=" .. (self.auto and 1 or 0)
     .. "|dbg=" .. (self.dbg or ""):gsub("[^%w%:%-]", "_")
   if html5 then
@@ -777,6 +778,7 @@ function init(self)
   self.screen = "title"
   self.unlocked, self.stars = 1, {}
   self.muted = false
+  self.player_muted = false
   self.paused, self.auto = false, false
   self.dbg = ""
   math.randomseed(os.time())
@@ -857,6 +859,9 @@ function on_message(self, message_id, message, sender)
       gui.set_text(self.mute_label,
         self.muted and "SOUND OFF" or "SOUND ON")
     end
+    report_state(self)
+  elseif message_id == hash("set_player_mute") then
+    self.player_muted = message.muted
     report_state(self)
   elseif message_id == hash("set_unlocked") then
     self.unlocked = message.unlocked

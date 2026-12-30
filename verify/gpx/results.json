@@ -1,0 +1,382 @@
+{
+ "pass": 75,
+ "fail": 0,
+ "results": [
+  {
+   "name": "levels parsed 12",
+   "ok": true,
+   "detail": 12
+  },
+  {
+   "name": "title loads",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "canvas non-blank (colours > 40)",
+   "ok": true,
+   "detail": "colours=348"
+  },
+  {
+   "name": "GamePix SDK loads (window.GamePix object)",
+   "ok": true,
+   "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+  },
+  {
+   "name": "GamePix lifecycle/ads/events API present",
+   "ok": true,
+   "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+  },
+  {
+   "name": "soundOff/soundOn handlers declared",
+   "ok": true,
+   "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+  },
+  {
+   "name": "GamePix loaded() reported from Lua at title",
+   "ok": true,
+   "detail": "flag=1"
+  },
+  {
+   "name": "no GameDistribution residue in page",
+   "ok": true,
+   "detail": "{\"gdOptions\":\"undefined\",\"gdsdk\":\"undefined\"}"
+  },
+  {
+   "name": "how-to opens",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=howto"
+  },
+  {
+   "name": "how-to closes",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "level select opens",
+   "ok": true,
+   "detail": "RSB|screen=levels|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "fresh unlock = 1",
+   "ok": true,
+   "detail": "RSB|screen=levels|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "locked L12 refused",
+   "ok": true,
+   "detail": "RSB|screen=levels|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "levels back to title",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "pre-roll interstitial pauses then resumes",
+   "ok": true,
+   "detail": "sawPause=true unpaused=true"
+  },
+  {
+   "name": "GamePix gameStart() reported from Lua",
+   "ok": true,
+   "detail": "flag=1"
+  },
+  {
+   "name": "play starts L1",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "L1 start mirror",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "L1 limit/mission mirror",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "dead pick clinks refused",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=clink"
+  },
+  {
+   "name": "jar tap sews button",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=1|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,1,3,2|sel=1|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "UNDO button unpicks",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,2,3,2|sel=1|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "arrow moves selection",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,2,3,2|sel=2|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "arrow back",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,2,3,2|sel=1|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "Space sews selected",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=1|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,1,3,2|sel=1|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "Z undo",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,2,3,2|sel=1|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "undo empty refused",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,2,3,2|sel=1|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=refused"
+  },
+  {
+   "name": "T cycles selection",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=1|limit=4|jar=4,2,3,2|sel=2|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=refused"
+  },
+  {
+   "name": "R reset",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "RESET button",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "P pause",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "pause resume button",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "HUD pause",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "Esc resume",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "M mute",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=1|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "HUD mute toggle back",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "manual sew 5 buttons",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=5|slots=8|gi=2|garments=2|clinks=0|limit=4|jar=3,0,1,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "bot wins L1",
+   "ok": true,
+   "detail": "RSB|screen=win|level=1|placed=8|slots=8|gi=2|garments=2|clinks=0|limit=4|jar=0,0,1,2|sel=0|mission=quiet|param=1|missionok=1|score=380|stars=3|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "L1 exact score 380",
+   "ok": true,
+   "detail": "RSB|screen=win|level=1|placed=8|slots=8|gi=2|garments=2|clinks=0|limit=4|jar=0,0,1,2|sel=0|mission=quiet|param=1|missionok=1|score=380|stars=3|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "L1 exact placed/clinks",
+   "ok": true,
+   "detail": "RSB|screen=win|level=1|placed=8|slots=8|gi=2|garments=2|clinks=0|limit=4|jar=0,0,1,2|sel=0|mission=quiet|param=1|missionok=1|score=380|stars=3|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "L1 3 stars + mission",
+   "ok": true,
+   "detail": "RSB|screen=win|level=1|placed=8|slots=8|gi=2|garments=2|clinks=0|limit=4|jar=0,0,1,2|sel=0|mission=quiet|param=1|missionok=1|score=380|stars=3|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "save unlock after L1",
+   "ok": true,
+   "detail": "RSB|screen=win|level=1|placed=8|slots=8|gi=2|garments=2|clinks=0|limit=4|jar=0,0,1,2|sel=0|mission=quiet|param=1|missionok=1|score=380|stars=3|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "level-complete interstitial pauses then resumes",
+   "ok": true,
+   "detail": "sawPause=true unpaused=true"
+  },
+  {
+   "name": "NEXT to L2",
+   "ok": true,
+   "detail": "RSB|screen=play|level=2|placed=0|slots=9|gi=1|garments=2|clinks=0|limit=4|jar=1,2,7,1|sel=0|mission=rainbow|param=4|missionok=0|score=0|stars=0|unlocked=2|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "MENU to title",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "U unlock all",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "L12 opens after U",
+   "ok": true,
+   "detail": "RSB|screen=play|level=12|placed=0|slots=23|gi=1|garments=4|clinks=0|limit=4|jar=7,6,2,10|sel=0|mission=gentle|param=1|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "bot wins L12 exact",
+   "ok": true,
+   "detail": "RSB|screen=win|level=12|placed=23|slots=23|gi=4|garments=4|clinks=0|limit=4|jar=0,0,1,1|sel=1|mission=gentle|param=1|missionok=1|score=530|stars=3|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "win MENU",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "lose by clinks",
+   "ok": true,
+   "detail": "RSB|screen=lose|level=1|placed=0|slots=8|gi=1|garments=2|clinks=4|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=clink"
+  },
+  {
+   "name": "TRY AGAIN resets",
+   "ok": true,
+   "detail": "RSB|screen=play|level=1|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=4,2,3,2|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "endless wave 1 starts",
+   "ok": true,
+   "detail": "RSB|screen=play|level=0|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=2,4,2,3|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "endless jar/limit mirror",
+   "ok": true,
+   "detail": "RSB|screen=play|level=0|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=2,4,2,3|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "endless pause",
+   "ok": true,
+   "detail": "RSB|screen=play|level=0|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=2,4,2,3|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "endless mute",
+   "ok": true,
+   "detail": "RSB|screen=play|level=0|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=2,4,2,3|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=1|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "endless wave 1 bot exact 380",
+   "ok": true,
+   "detail": "RSB|screen=win|level=0|placed=8|slots=8|gi=2|garments=2|clinks=0|limit=4|jar=2,0,0,1|sel=1|mission=quiet|param=1|missionok=1|score=380|stars=3|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "endless NEXT interstitial pauses then resumes",
+   "ok": true,
+   "detail": "sawPause=true unpaused=true"
+  },
+  {
+   "name": "NEXT WAVE 2",
+   "ok": true,
+   "detail": "RSB|screen=play|level=0|placed=0|slots=9|gi=1|garments=2|clinks=0|limit=4|jar=7,1,1,2|sel=0|mission=rainbow|param=4|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "endless fail 1",
+   "ok": true,
+   "detail": "RSB|screen=lose|level=0|placed=0|slots=9|gi=1|garments=2|clinks=4|limit=4|jar=7,1,1,2|sel=3|mission=rainbow|param=4|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=1|paused=0|muted=0|pmuted=0|auto=0|dbg=clink"
+  },
+  {
+   "name": "retry wave 2 after fail 1",
+   "ok": true,
+   "detail": "RSB|screen=play|level=0|placed=0|slots=9|gi=1|garments=2|clinks=0|limit=4|jar=7,1,1,2|sel=0|mission=rainbow|param=4|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=1|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "endless fail 2",
+   "ok": true,
+   "detail": "RSB|screen=lose|level=0|placed=0|slots=9|gi=1|garments=2|clinks=4|limit=4|jar=7,1,1,2|sel=3|mission=rainbow|param=4|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=2|paused=0|muted=0|pmuted=0|auto=0|dbg=clink"
+  },
+  {
+   "name": "retry wave 2 after fail 2",
+   "ok": true,
+   "detail": "RSB|screen=play|level=0|placed=0|slots=9|gi=1|garments=2|clinks=0|limit=4|jar=7,1,1,2|sel=0|mission=rainbow|param=4|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=2|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "third fail run over",
+   "ok": true,
+   "detail": "RSB|screen=runover|level=0|placed=0|slots=9|gi=1|garments=2|clinks=4|limit=4|jar=7,1,1,2|sel=3|mission=rainbow|param=4|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=3|paused=0|muted=0|pmuted=0|auto=0|dbg=runover"
+  },
+  {
+   "name": "NEW RUN wave 1",
+   "ok": true,
+   "detail": "RSB|screen=play|level=0|placed=0|slots=8|gi=1|garments=2|clinks=0|limit=4|jar=2,4,2,3|sel=0|mission=quiet|param=1|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "final MENU",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "Enter primary on title",
+   "ok": true,
+   "detail": "RSB|screen=play|level=2|placed=0|slots=9|gi=1|garments=2|clinks=0|limit=4|jar=1,2,7,1|sel=0|mission=rainbow|param=4|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "MENU after Enter",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "soundOff handler mutes (pmuted=1, own unchanged)",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=1|auto=0|dbg="
+  },
+  {
+   "name": "soundOn handler unmutes (pmuted=0, own unchanged)",
+   "ok": true,
+   "detail": "RSB|screen=title|level=0|placed=0|slots=0|gi=0|garments=0|clinks=0|limit=0|jar=|sel=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+  },
+  {
+   "name": "no soundOff-not-declared warning in logs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "save file in IndexedDB (rice-sack-buttons)",
+   "ok": true,
+   "detail": "/data stores=FILE_DATA FILE_DATA keys=[\"/data/.Defold\",\"/data/.rice-sack-buttons\",\"/data/.rice-sack-buttons/rice-sack-buttons.save\"]"
+  },
+  {
+   "name": "save/load: muted + unlocked persist",
+   "ok": true,
+   "detail": "muted 1 -> 1 unlocked 12 -> 12"
+  },
+  {
+   "name": "GamePix loaded() again after reload",
+   "ok": true,
+   "detail": "flag=1"
+  },
+  {
+   "name": "soundOff/soundOn still declared after reload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no page/console errors (excl SDK noise)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "errors": []
+}

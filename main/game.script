@@ -1,9 +1,9 @@
 -- Rice Sack Buttons: controller. Owns save data, screen
--- flow, GD ads, music. The view (gui#gui) owns the board,
+-- flow, GamePix SDK, music. The view (gui#gui) owns the board,
 -- buttons, input and animations. Rules: main/model.lua.
 local sfx = require("main.sfx")
 local levels = require("main.levels")
-local gd = require("main.gd_ads")
+local gpx = require("main.gpx")
 
 local GUI = "gui#gui"
 -- sys.get_save_file puts the save inside the persistent
@@ -36,9 +36,11 @@ local function persist(self)
   pcall(sys.save, SAVE_FILE, self.save)
 end
 
+-- Effective audio mute: saved mute, ad pause, user pause, or
+-- GamePix Player sound toggle (never overwrites saved pref).
 local function apply_mute(self)
   sfx.set_muted(self.save.muted or self.ad_paused
-    or self.user_paused)
+    or self.user_paused or self.player_muted)
 end
 
 local show_title
@@ -49,7 +51,6 @@ show_title = function(self)
   self.screen = "title"
   self.paused = false
   self.user_paused = false
-  self.ad_paused = false
   apply_mute(self)
   sfx.music("bgm_menu")
   msg.post(GUI, "show_title", {
@@ -57,6 +58,7 @@ show_title = function(self)
     endless_best = self.save.endless_best,
     muted = self.save.muted,
   })
+  gpx.loaded()
 end
 
 local function show_levels(self)
@@ -73,9 +75,9 @@ start_level = function(self, n)
   self.screen = "play"
   self.user_paused = false
   self.paused = false
-  self.ad_paused = false
   apply_mute(self)
   sfx.music("bgm_game")
+  gpx.game_start()
   msg.post(GUI, "show_play", { level = n, endless = false,
     wave = 0, fails = 0, muted = self.save.muted,
     unlocked = self.save.unlocked })
@@ -86,9 +88,9 @@ start_wave = function(self, wave)
   self.screen = "play"
   self.user_paused = false
   self.paused = false
-  self.ad_paused = false
   apply_mute(self)
   sfx.music("bgm_game")
+  gpx.game_start()
   msg.post(GUI, "show_play", { level = 0, endless = true,
     wave = wave, fails = self.fails, muted = self.save.muted,
     unlocked = self.save.unlocked })
@@ -109,17 +111,28 @@ function init(self)
   self.endless_score = 0
   self.paused, self.user_paused, self.ad_paused =
     false, false, false
+  self.player_muted = false
   sfx.init(self.save.muted)
-  gd.init(function()
+  show_title(self)
+end
+
+function update(self, dt)
+  local want = gpx.poll_paused()
+  if want and not self.ad_paused then
     self.ad_paused = true
     apply_mute(self)
     msg.post(GUI, "ad_pause", {})
-  end, function()
+  elseif not want and self.ad_paused then
     self.ad_paused = false
     apply_mute(self)
     msg.post(GUI, "ad_resume", {})
-  end)
-  show_title(self)
+  end
+  local sound_off = gpx.poll_sound_off()
+  if sound_off ~= self.player_muted then
+    self.player_muted = sound_off
+    apply_mute(self)
+    msg.post(GUI, "set_player_mute", { muted = sound_off })
+  end
 end
 
 function on_message(self, message_id, message, sender)
@@ -127,7 +140,7 @@ function on_message(self, message_id, message, sender)
     if not self.save.played_once then
       self.save.played_once = true
       persist(self)
-      gd.show_preroll()
+      gpx.show_interstitial()
     end
     local n = 1
     for i = 1, self.save.unlocked do
@@ -145,14 +158,14 @@ function on_message(self, message_id, message, sender)
     if not self.save.played_once then
       self.save.played_once = true
       persist(self)
-      gd.show_preroll()
+      gpx.show_interstitial()
     end
     self.fails, self.endless_score = 0, 0
     start_wave(self, 1)
   elseif message_id == hash("ui_menu") then
     show_title(self)
   elseif message_id == hash("ui_next") then
-    gd.show_interstitial()
+    gpx.show_interstitial()
     if self.endless then
       start_wave(self, self.wave + 1)
     elseif self.level < #levels.LEVELS then
@@ -168,6 +181,7 @@ function on_message(self, message_id, message, sender)
     self.fails, self.endless_score = 0, 0
     start_wave(self, 1)
   elseif message_id == hash("level_won") then
+    gpx.happy_moment("level_complete")
     if self.endless then
       self.endless_score = self.endless_score
         + (message.score or 0)
@@ -194,6 +208,8 @@ function on_message(self, message_id, message, sender)
       missionok = message.missionok, endless = self.endless,
       wave = self.wave, unlocked = self.save.unlocked })
   elseif message_id == hash("level_lost") then
+    gpx.sad_moment(self.endless and "game_over"
+      or "level_failed")
     if self.endless then
       self.fails = self.fails + 1
       if self.fails >= 3 then

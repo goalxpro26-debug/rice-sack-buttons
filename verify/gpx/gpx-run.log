@@ -1,0 +1,78 @@
+PASS levels parsed 12
+serving /tmp/rsb/dist/html5/Rice Sack Buttons on http://localhost:8975
+PASS title loads
+PASS canvas non-blank (colours > 40)
+PASS GamePix SDK loads (window.GamePix object)
+PASS GamePix lifecycle/ads/events API present
+PASS soundOff/soundOn handlers declared
+PASS GamePix loaded() reported from Lua at title
+PASS no GameDistribution residue in page
+PASS how-to opens
+PASS how-to closes
+PASS level select opens
+PASS fresh unlock = 1
+PASS locked L12 refused
+PASS levels back to title
+PASS pre-roll interstitial pauses then resumes
+PASS GamePix gameStart() reported from Lua
+PASS play starts L1
+PASS L1 start mirror
+PASS L1 limit/mission mirror
+PASS dead pick clinks refused
+PASS jar tap sews button
+PASS UNDO button unpicks
+PASS arrow moves selection
+PASS arrow back
+PASS Space sews selected
+PASS Z undo
+PASS undo empty refused
+PASS T cycles selection
+PASS R reset
+PASS RESET button
+PASS P pause
+PASS pause resume button
+PASS HUD pause
+PASS Esc resume
+PASS M mute
+PASS HUD mute toggle back
+PASS manual sew 5 buttons
+PASS bot wins L1
+PASS L1 exact score 380
+PASS L1 exact placed/clinks
+PASS L1 3 stars + mission
+PASS save unlock after L1
+PASS level-complete interstitial pauses then resumes
+PASS NEXT to L2
+PASS MENU to title
+PASS U unlock all
+PASS L12 opens after U
+PASS bot wins L12 exact
+PASS win MENU
+PASS lose by clinks
+PASS TRY AGAIN resets
+PASS endless wave 1 starts
+PASS endless jar/limit mirror
+PASS endless pause
+PASS endless mute
+PASS endless wave 1 bot exact 380
+PASS endless NEXT interstitial pauses then resumes
+PASS NEXT WAVE 2
+PASS endless fail 1
+PASS retry wave 2 after fail 1
+PASS endless fail 2
+PASS retry wave 2 after fail 2
+PASS third fail run over
+PASS NEW RUN wave 1
+PASS final MENU
+PASS Enter primary on title
+PASS MENU after Enter
+PASS soundOff handler mutes (pmuted=1, own unchanged)
+PASS soundOn handler unmutes (pmuted=0, own unchanged)
+PASS no soundOff-not-declared warning in logs
+indexedDB before reload: /data stores=FILE_DATA FILE_DATA keys=["/data/.Defold","/data/.rice-sack-buttons","/data/.rice-sack-buttons/rice-sack-buttons.save"]
+PASS save file in IndexedDB (rice-sack-buttons)
+PASS save/load: muted + unlocked persist
+PASS GamePix loaded() again after reload
+PASS soundOff/soundOn still declared after reload
+PASS no page/console errors (excl SDK noise)
+VERIFY 75/75 PASS
